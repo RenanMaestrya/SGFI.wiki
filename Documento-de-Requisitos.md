@@ -33,7 +33,7 @@ Administrador(a)
 - [ X ] Obrigatório [  ] Importante  [  ] Desejável
 
 ### [RF002 - Administrador(a) deve poder marcar as solicitações como pendente, impresso ou retirado]
-*Detalhes:*
+**Detalhes:**
 
 - As solicitações serão categorizadas dentre esses três pontos para melhor organização
 
