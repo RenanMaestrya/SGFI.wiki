@@ -1,4 +1,4 @@
-## Sistema de Gerenciamento da Fila de Impressão
+## Visão Geral do Sistema
 
 - O sistema de Gerenciamento da Fila de Impressão deve ser uma solução projetada para otimizar e controlar o fluxo do trabalho de impressões de documentos em geral no campus. 
 - Os documentos para impressão são enviados para o sistema a partir de dispositivos como computadores, laptops e smartphones por meio da internet. 
