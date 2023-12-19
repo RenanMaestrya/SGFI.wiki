@@ -1,7 +1,7 @@
 Documento de Requisitos
 
 1. Introdução
-1.1 Propósito do documento
+1.1. Propósito do documento
 Este documento propõe a especificação dos requisitos do Sistema de Gerenciamento da Fila de Impressão que será aplicado no setor de gráfica do IFRN.
 1.2 Escopo do produto
 O sistema tem como fundamento auxiliar e reduzir processos manuais durante as solicitações de impressão.
