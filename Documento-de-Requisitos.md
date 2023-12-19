@@ -19,6 +19,7 @@ Para realizar acesso ao sistema os usuários poderão se autenticar através do 
 ## 3.1 Requisitos Funcionais
 
 ### [RF001]
+
 Administrador(a) deve poder receber solicitações de impressão no sistema
 Detalhes
 Informações da impressão: documento a ser impresso, quantidade de cópias e data de retirada;
