@@ -32,24 +32,31 @@ Administrador(a)
 
 [ X ] Obrigatório [  ] Importante  [  ] Desejável
 
+### [RF002 - Administrador(a) deve poder marcar as solicitações como pendente, impresso ou retirado]
+- Detalhes:
 
-RF002
-Administrador(a) deve poder marcar as solicitações como pendente, impresso ou retirado
-Detalhes
 As solicitações serão categorizadas dentre esses três pontos para melhor organização
-Responsável
+
+- Responsável:
+
 Administrador(a)
-Importância
+
+- Importância:
+
 [ X ] Obrigatório [  ] Importante  [  ] Desejável
 
+### [RF003 - AAdministrador(a) deve poder notificar em alguns casos específicos ]
+- Detalhes:
 
-RF003
-Administrador(a) deve poder notificar em alguns casos específicos 
-Detalhes
 Deve poder notificar quando a impressão estiver pronta para retirada, quando houver problemas que impossibilitem o funcionamento geral e para demais avisos.
-Importância
-[  ] Obrigatório [ X ] Importante  [  ] Desejável
 
+- Responsável:
+
+Administrador(a)
+
+- Importância:
+
+[  ] Obrigatório [ X ] Importante  [  ] Desejável
 
 3.1 Requisitos não Funcionais
 RNF001
