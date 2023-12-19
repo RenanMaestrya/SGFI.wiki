@@ -19,44 +19,44 @@ Para realizar acesso ao sistema os usuários poderão se autenticar através do 
 ## 3.1. Requisitos Funcionais
 
 ### [RF001 - Administrador(a) deve poder receber solicitações de impressão no sistema]
-- Detalhes:
+**Detalhes:**
 
-Informações da impressão: documento a ser impresso, quantidade de cópias e data de retirada;
+- Informações da impressão: documento a ser impresso, quantidade de cópias e data de retirada;
 Dados do professor: Nome e matrícula
 
-- Responsável:
+**Responsável:**
 
 Administrador(a)
 
-- Importância:
+**Importância:**
 
-[ X ] Obrigatório [  ] Importante  [  ] Desejável
+- [ X ] Obrigatório [  ] Importante  [  ] Desejável
 
 ### [RF002 - Administrador(a) deve poder marcar as solicitações como pendente, impresso ou retirado]
-- Detalhes:
+*Detalhes:*
 
-As solicitações serão categorizadas dentre esses três pontos para melhor organização
+- As solicitações serão categorizadas dentre esses três pontos para melhor organização
 
-- Responsável:
+**Responsável:**
 
-Administrador(a)
+- Administrador(a)
 
-- Importância:
+**Importância:**
 
-[ X ] Obrigatório [  ] Importante  [  ] Desejável
+- [ X ] Obrigatório [  ] Importante  [  ] Desejável
 
 ### [RF003 - AAdministrador(a) deve poder notificar em alguns casos específicos ]
-- Detalhes:
+**Detalhes:**
 
-Deve poder notificar quando a impressão estiver pronta para retirada, quando houver problemas que impossibilitem o funcionamento geral e para demais avisos.
+- Deve poder notificar quando a impressão estiver pronta para retirada, quando houver problemas que impossibilitem o funcionamento geral e para demais avisos.
 
-- Responsável:
+**Responsável:**
 
-Administrador(a)
+- Administrador(a)
 
-- Importância:
+**Importância:**
 
-[  ] Obrigatório [ X ] Importante  [  ] Desejável
+- [  ] Obrigatório [ X ] Importante  [  ] Desejável
 
 3.1 Requisitos não Funcionais
 RNF001
