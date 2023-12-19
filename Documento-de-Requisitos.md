@@ -18,17 +18,15 @@ Para realizar acesso ao sistema os usuários poderão se autenticar através do 
 # 3. Requisitos
 ## 3.1. Requisitos Funcionais
 
-### [RF001]
-
-- Administrador(a) deve poder receber solicitações de impressão no sistema
-Detalhes
+### [RF001 - Administrador(a) deve poder receber solicitações de impressão no sistema]
+- Detalhes
 Informações da impressão: documento a ser impresso, quantidade de cópias e data de retirada;
 Dados do professor: Nome e matrícula
-Restrições
--
-Responsável
+
+- Responsável
 Administrador(a)
-Importância
+
+- Importância
 [ X ] Obrigatório [  ] Importante  [  ] Desejável
 
 
