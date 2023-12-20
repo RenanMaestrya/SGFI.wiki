@@ -45,7 +45,7 @@ Administrador(a)
 
 - [ X ] Obrigatório [  ] Importante  [  ] Desejável
 
-### [RF003 - AAdministrador(a) deve poder notificar em alguns casos específicos ]
+### [RF003 - Administrador(a) deve poder notificar em alguns casos específicos ]
 **Detalhes:**
 
 - Deve poder notificar quando a impressão estiver pronta para retirada, quando houver problemas que impossibilitem o funcionamento geral e para demais avisos.
@@ -58,22 +58,26 @@ Administrador(a)
 
 - [  ] Obrigatório [ X ] Importante  [  ] Desejável
 
-3.1 Requisitos não Funcionais
-RNF001
-Permitir que professores possam enviar mensagens de forma mais prática
-Detalhes
-Através de um mecanismo de mensagem os professores poderiam fazer a solicitação de forma mais conveniente.
+## 3.1 Requisitos não Funcionais
+
+### [RNF001 - Permitir que professores possam enviar mensagens de forma mais prática]
+
+**Detalhes:**
+
+- Através de um mecanismo de mensagem os professores poderiam fazer a solicitação de forma mais conveniente.
 
 	
-RNF002
-Permitir que o(a) administrador(a) receba as mensagens de forma mais organizada e concisa
-Detalhes
-As mensagens devem ser enfileiradas automaticamente de acordo com os requisitos da mesma, como data de retirada e prioridade do documento.
+### [RNF002 - Permitir que o(a) administrador(a) receba as mensagens de forma mais organizada e concisa]
+
+**Detalhes**
+
+- As mensagens devem ser enfileiradas automaticamente de acordo com os requisitos da mesma, como data de retirada e prioridade do documento.
 
 	
-RNF003
-Deve existir um alerta visual quando se tratar de uma solicitação de prova
-Detalhes
-Sempre que for identificada uma solicitação de impressão de uma prova, o sistema deve alertar, de maneira visual, o mesmo.
+### [RNF003 - Deve existir um alerta visual quando se tratar de uma solicitação de prova]
+
+**Detalhes**
+
+- Sempre que for identificada uma solicitação de impressão de uma prova, o sistema deve alertar, de maneira visual, o mesmo.
 
 
