@@ -1,4 +1,10 @@
 ## Segue abaixo os diagramas de sequência das principais funcionalidades do SGFI
 
-![Diagrama de Sequência (1)-1](https://github.com/RenanMaestrya/SGFI/assets/95248045/463e45e9-30e8-461d-bf57-39a35492b2d9)
-![Diagrama de Sequência (1)-2](https://github.com/RenanMaestrya/SGFI/assets/95248045/49d4279b-2778-4b42-a96c-4859e5ee8b6a)
+### Solicitar impressão
+![Solicitar impressão](https://github.com/RenanMaestrya/SGFI/assets/95248045/bb5a7d83-b5a7-4f6a-920f-7ddfad011a7f)
+
+### Visualizar lista de impressão
+![Visualizar lista de impressões](https://github.com/RenanMaestrya/SGFI/assets/95248045/3fb5b3ab-3efa-49c5-a58a-7d770884c6bd)
+
+### Gerenciar impressão
+![Gerenciar impressão](https://github.com/RenanMaestrya/SGFI/assets/95248045/9c6e8a55-b69e-4178-9598-3a4678dd3b55)
