@@ -1,3 +1,5 @@
+![Cover](https://github.com/RenanMaestrya/SGFI/assets/95248045/d4510eb0-b41b-4cf6-9311-4525e42b8dc7)
+
 ## Visão Geral do Sistema
 
 - O sistema de Gerenciamento da Fila de Impressão deve ser uma solução projetada para otimizar e controlar o fluxo do trabalho de impressões de documentos em geral no campus. 
